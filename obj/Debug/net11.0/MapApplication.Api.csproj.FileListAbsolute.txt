@@ -53,3 +53,4 @@ C:\Users\Vaturi\Documents\Map-Application-server\obj\Debug\net11.0\refint\MapApp
 C:\Users\Vaturi\Documents\Map-Application-server\obj\Debug\net11.0\MapApplication.Api.pdb
 C:\Users\Vaturi\Documents\Map-Application-server\obj\Debug\net11.0\MapApplication.Api.genruntimeconfig.cache
 C:\Users\Vaturi\Documents\Map-Application-server\obj\Debug\net11.0\ref\MapApplication.Api.dll
+C:\Users\Vaturi\Documents\Map-Application-server\obj\Debug\net11.0\MapApplication.Api.sourcelink.json
