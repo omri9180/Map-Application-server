@@ -56,7 +56,7 @@ public class ObjectService : IObjectService
                 );
             }
 
-            if (dto.Type != "marker" && dto.Type != "jeep")
+            if (dto.Type is not ("marker" or "jeep" or "people" or "camp"))
             {
                 throw new ArgumentException(
                     "Invalid object type."

@@ -10,7 +10,7 @@ public class CreateObjectDto
     public string Name { get; set; } = string.Empty;
 
     [Required]
-    [RegularExpression("^(marker|jeep)$")]
+    [RegularExpression("^(marker|jeep|people|camp)$")]
     public string Type { get; set; } = string.Empty;
 
     [Required]
