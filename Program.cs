@@ -19,7 +19,7 @@ builder.Services.AddCors(options =>
     options.AddPolicy("FrontendPolicy", policy =>
     {
         policy
-            .WithOrigins()
+            .WithOrigins("http://localhost:5173")
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
@@ -28,7 +28,6 @@ builder.Services.AddCors(options =>
 // Controllers
 builder.Services.AddControllers();
 
-builder.Services.AddSingleton<MongoDbContext>();
 
 // Repositories
 builder.Services.AddScoped<
@@ -78,6 +77,7 @@ builder.Services.AddSingleton<MongoDbContext>();
 
 var app = builder.Build();
 
+app.UseCors("FrontendPolicy");
 app.UseMiddleware<ExceptionHandlingMiddleware>();
 
 if (app.Environment.IsDevelopment())
